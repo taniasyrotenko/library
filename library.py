@@ -1,5 +1,6 @@
+# Collection of new books
 book_list = [
     'Harry Potter',
     'The Hobbit',
-    'Alice in Wonderland'
+    'The Little Prince'
 ]
